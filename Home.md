@@ -14,3 +14,19 @@ escrever o codigo:
 
 *para sair: 
 ``exit()``
+
+escolhemos um nome para a variavel e da um valor para ela
+exemplo:
+x=3
+print(x)
+3
+
+nao podemos começar uma variavel com letra maiuscula 
+bibiGy=9
+print(bibiGy)
+9
+
+identação
+if 5>2:
+ (tab) print("cinco é maior que 2")
+No python usamos o (TAB) em vez de {} que normalmente usamos em Javascript ou em outras linguagens de programação
