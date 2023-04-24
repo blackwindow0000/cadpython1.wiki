@@ -28,5 +28,7 @@ Não podemos começar uma variavel com letra maiuscula
 
 ``identação``
 ``if 5>2:``
-`` * (tab) print("cinco é maior que 2")``
+`` * (tab) print("cinco é maior que 2")`` 
+
+
 No python usamos o (TAB) em vez de { } que normalmente usamos em Javascript ou em outras linguagens de programação
