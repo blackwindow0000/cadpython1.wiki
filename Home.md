@@ -32,3 +32,5 @@ Não podemos começar uma variavel com letra maiuscula
 
 
 No python usamos o (TAB) em vez de { } que normalmente usamos em Javascript ou em outras linguagens de programação
+
+``str()``(palavra ou frase) ``int()`` (inteiro) `float()` (real)
