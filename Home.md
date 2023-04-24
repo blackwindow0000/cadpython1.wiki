@@ -10,7 +10,7 @@ Este é o exemplo de código em python
 *CND para entrar no windons (uma tela preta)
 escrever o codigo:
 
-'python --version'
+``python --version``
 
 *para sair: 
-'exit()'
+``exit()``
