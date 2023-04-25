@@ -39,4 +39,8 @@ No python usamos o (TAB) em vez de { } que normalmente usamos em Javascript ou e
 
 # Exercicio de programação
 
-1_Faça um programa que receba a como entrada dois números inteiros e faça amultiplicação entre esses dois números
+1_Faça um programa que receba a como entrada dois números inteiros e faça amultiplicação entre esses dois números 
+
+
+
+`num1=input("digite um numero:") num2=input("digite outro numero:") x=int(num1) y=int(num2) resultado=x*y print(resultado)`
