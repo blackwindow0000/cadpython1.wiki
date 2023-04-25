@@ -34,7 +34,7 @@ Não podemos começar uma variavel com letra maiuscula
 
 No python usamos o (TAB) em vez de { } que normalmente usamos em Javascript ou em outras linguagens de programação
 
-``str()``(palavra ou frase) ``int()`` (inteiro) `float()` (real) 
+``str()``(palavra ou frase) ``int()`` (inteiro) `float()` (real) imput(recebe os dados do usuário)
 
 ## NovoTec 25/04/23
 
@@ -52,3 +52,13 @@ print("O resultado da multiplicação é:",result)
 ## somador.py
 
 `num1=input("digite um numero:") num2=input("digite outro numero:") x=int(num1) y=int(num2) resultado=x*y print(resultado)`
+
+## 2.2_idade.py
+
+`print("Qual é a sua idade")
+idade=input()
+x=int(idade)
+if x>=18:
+    print("Você é maior de idade")
+    if x<18:
+        print("Você é menor de idade")`
