@@ -28,8 +28,9 @@ Não podemos começar uma variavel com letra maiuscula
 
 ``identação``
 ``if 5>2:``
-`` * (tab) print("cinco é maior que 2")`` 
+`` * (tab) print("cinco é maior que 2")``  
 
+`dir exibir as pastas cd entrar nas pastas cd.. sair das pastas`
 
 No python usamos o (TAB) em vez de { } que normalmente usamos em Javascript ou em outras linguagens de programação
 
@@ -37,15 +38,17 @@ No python usamos o (TAB) em vez de { } que normalmente usamos em Javascript ou e
 
 ## NovoTec 25/04/23
 
-# Exercicio de programação
+# Exercicio de programação 
 
 1_Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números 
+
+## multiplicador.py
 
 `num1=input("digite um numero inteiro:")
 num2=input("digite outro numero inteiro:")
 resultado=num1*num2
 print("O resultado da multiplicação é:",result)
 `
-
+## somador.py
 
 `num1=input("digite um numero:") num2=input("digite outro numero:") x=int(num1) y=int(num2) resultado=x*y print(resultado)`
