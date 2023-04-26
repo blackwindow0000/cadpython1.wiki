@@ -62,3 +62,18 @@ if x>=18:
     print("Você é maior de idade")
     if x<18:
         print("Você é menor de idade")`
+# 26/04/23
+
+## Imagens Renpy
+
+ Hoje,adicionamos ao nosso jogo imagem do personagem e o cenario
+ 
+ Personagem:
+show "nome da imagem"
+-primeiro baixamos um personagem em png,redimencionamos a imagem de acordo com o tamanho do jogo e adicionamos na pasta do jogo em imagens. 
+-Logo após isso usamos o codigo "show"
+ 
+ Cenario
+scene "nome da imagem"
+-baixamos o cenario em jpg,redimencionamos a imagem de acordo com o tamanho do jogo e adicionamos na pasta do jogo em imagens,
+-Depois usamos "scene"
