@@ -70,10 +70,15 @@ if x>=18:
  
  Personagem:
 show "nome da imagem"
+
 -primeiro baixamos um personagem em png,redimencionamos a imagem de acordo com o tamanho do jogo e adicionamos na pasta do jogo em imagens. 
+
 -Logo após isso usamos o codigo "show"
  
  Cenario
+
 scene "nome da imagem"
--baixamos o cenario em jpg,redimencionamos a imagem de acordo com o tamanho do jogo e adicionamos na pasta do jogo em imagens,
+
+-baixamos o cenario em jpg,redimencionamos a imagem de acordo com o tamanho do jogo e adicionamos na pasta do jogo em imagens.
+
 -Depois usamos "scene"
