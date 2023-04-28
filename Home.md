@@ -108,3 +108,13 @@ R: é preciso anunciar qual personagem vai falar usando comando:
 
 show  nome do personagem
 em seguida digitar o "Character " que define o personagem e na mesma linha escrever dentro de aspas a fala
+
+É preciso anunciar qual personagem vai falar usando a letra definida
+
+ label start:
+
+     f "olá eu sou o Fulano. Qual seu nome?"
+
+     c "Meu nome é Ciclano, prazer em conhece-lo Fulano"
+
+     "Eu sou o narrador, a fala é dita diretamente sem especificar o personagem"
