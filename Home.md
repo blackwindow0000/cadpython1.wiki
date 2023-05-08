@@ -153,14 +153,14 @@ label marry:
 
 08/05/23
 
-5.1 - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem vindo[nome do usuário]``
+5.1 - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem-vindo[nome do usuário]``
 
-   ``nome=input("Qual seu nome?")``
+   nome=input("Qual seu nome?")
 
-    ``print("Seja bem vindo",nome)``
+  print("Seja bem vindo",nome)
 
 5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
 
-C = 5 * ((F-32) / 9).
+C = 5 * (F-32) / 9).
 
-5.3 - Faça um programa que peça para o usuario digitar uma letra e verifique se a letra é vogal ou consoante
+5.3 - Faça um programa que peça para o usuário digitar uma letra e verifique se a letra é vogal ou consoante
