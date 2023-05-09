@@ -151,19 +151,19 @@ label marry:
 `"And so, we become a visual novel creating` duo."
 
 
-08/05/23
+### 08/05/23
 
-5.1 - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem-vindo[nome do usuário]``
+## 5.1 - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem-vindo[nome do usuário]``
 
    ``nome=input("Qual seu nome?")``
 
  `` print("Seja bem vindo",nome)``
 
-5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
+## 5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
 
 C = 5 * (F-32) / 9).
 
-5.3 - Faça um programa que peça para o usuário digitar uma letra e verifique se a letra é vogal ou consoante 
+## 5.3 - Faça um programa que peça para o usuário digitar uma letra e verifique se a letra é vogal ou consoante 
 
 `letra=input ("digite uma letra:")
 print("voce digitou", letra) 
@@ -179,3 +179,12 @@ elif letra=="u":
     print("voce digitou uma vogal")
 else:
     print("Voce digitou uma consoante")`
+
+## outra forma de fazer esse programa
+
+`letra=input("Digite uma letra:")
+vogais=["a", "e", "i", "o", "u"]
+if letra in vogais:
+    print("A letra",letra,"é uma vogal")
+else:
+    print("A letra",letra,"é uma consoante")`
